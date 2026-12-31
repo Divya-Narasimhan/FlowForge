@@ -7,22 +7,7 @@ Designed for Information Technology and Computer Science Computer Networks cours
 
 ---
 
-## 🌌 Visual Identity: Dark Nebula × Deep Ocean
 
-The application implements a dedicated dark operations theme:
-- **Primary Cosmic Background:** `#100D1D` (Deep cosmic purple)
-- **Secondary Surfaces:** `#17132B` (Dark plum)
-- **Network Canvas Workspace:** `#0C202B` (Deep ocean blue)
-- **Elevated Interactive Cards:** `#211A38` (Dark violet-blue)
-- **Primary Accent:** `#8B5CF6` (Electric violet for shortest paths and active states)
-- **Secondary Accent:** `#22D3EE` (Cyan for packet animation and handles)
-- **Lavender Highlights:** `#C084FC`
-- **Telemetry Indicators:**
-  - **Healthy / Active:** `#34D399` (Teal-green)
-  - **Failover / Warning:** `#FBBF24` (Amber)
-  - **Severed / Offline:** `#F87171` (Clear red)
-
----
 
 ## 🛠️ Technology Stack
 
@@ -133,29 +118,3 @@ npm run build
 npm run start
 ```
 
----
-
-## 🎓 Faculty Demonstration Walkthrough
-
-When presenting FlowForge to faculty or evaluators, follow this 5-minute demonstration script:
-
-1. **Dashboard Overview (`/`):**
-   - Point out the Dark Nebula operations design and the dynamic summary cards (8 nodes, 9 active links, 100% network availability).
-2. **Shortest-Path Simulation (`/simulator`):**
-   - Show source `Host Admin` (`192.168.10.15`) and target `Web Portal` (`172.16.0.50`).
-   - Click **"Start Simulation"**. Observe the route highlighting in violet and the cyan packet moving along the path: `Host Admin → Access Switch → Core Router Alpha → Distribution Gateway → DC Switch → Web Portal` (Metric Cost: **7**, Latency: **13ms**).
-   - Toggle **"Inspect Dijkstra Math Trace"** to show the tentative distance vector table and edge relaxations.
-3. **Resilience & Failover Demonstration (`/failure-lab`):**
-   - Click **"Simulate Fault"** on *Primary Core Link Severed* (`link-sw-core1`).
-   - Point out that the link turns dashed red, and the resilience matrix immediately shows:
-     - **Status:** *Rerouted via Alternate Path*
-     - **Path:** Detours through `Core Router Beta`
-     - **Cost Delta:** `+3 Metric Penalty` (Cost increases from 7 to 10)
-     - **Latency Delta:** `+5ms Delay`
-4. **Partition Detection:**
-   - In Failure Lab, activate *Complete Backbone Partition (Dual Failure)*.
-   - Show that Dijkstra reports destination is **Unreachable** and the top header badge flags **Network Partitioned**.
-   - Click **"Restore All Components"** to bring the network back to 100% health.
-5. **Analytics & Diagnostics (`/analytics` & `/diagnostics`):**
-   - Navigate to `/analytics` to show how recorded runs populate the Recharts cost, hop count, and latency charts.
-   - Navigate to `/diagnostics`, enter `cloudflare.com`, and run a live DNS resolution to demonstrate the real server-side diagnostic capability.
