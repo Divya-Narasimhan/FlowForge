@@ -1,9 +1,9 @@
 
 # FlowForge — Interactive Network Routing, Simulation & Resilience Platform
 
-**FlowForge** is a university-level computer networks educational platform that combines the aesthetic precision of a modern Network Operations Center (NOC) with the mathematical interactivity of an algorithmic network simulation engine.
+**FlowForge** is a platform that combines the aesthetic precision of a modern Network Operations Center (NOC) with the mathematical interactivity of an algorithmic network simulation engine.
 
-Designed for Information Technology and Computer Science Computer Networks courses, FlowForge allows students and faculty to model network topologies, trace packet routes, visualize shortest-path graph algorithms (Dijkstra and BFS), inject link and router failures, observe autonomous route reconvergence, and analyze telemetry performance metrics.
+FlowForge allows students and faculty to model network topologies, trace packet routes, visualize shortest-path graph algorithms (Dijkstra and BFS), inject link and router failures, observe autonomous route reconvergence, and analyze telemetry performance metrics.
 
 ---
 
